@@ -1,0 +1,55 @@
+h1{
+    color: silver;
+    background-color: black;
+}
+
+.list{
+    background-color: black;
+}
+
+#egg{
+    color: deeppink;
+}
+
+#chicken{
+    color: deepskyblue;
+}
+
+#whey{
+    color: lawngreen;
+}
+
+#dal{
+    color: yellow;
+}
+
+h2{
+    color: red;
+    background-color: black;
+}
+
+#Walking{
+    color: deeppink;
+}
+
+#Running{
+    color: deepskyblue;
+}
+
+#Push-ups{
+    color: lawngreen;
+}
+
+#squats{
+    color: yellow;
+}
+
+p{
+    background-color: black;
+    color: plum;
+}
+
+*{
+    background-color: black;
+}
+
