@@ -1,0 +1,23 @@
+h1{
+    background-color: deepskyblue !important;
+}
+
+#one{
+    background-color: deeppink;
+}
+
+.two{
+    background-color: lawngreen;
+}
+
+h1[draggable="true"]{
+    background-color: gold;
+}
+
+body > h1{
+    background-color: fuchsia;
+}
+
+body h1{
+    background-color: midnightblue;
+}
