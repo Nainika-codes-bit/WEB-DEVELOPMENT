@@ -1,0 +1,19 @@
+h1{
+    color: rgb(219, 7, 7)
+}
+
+h2{
+    color:rgba(255, 0, 208, 0.8)
+}
+
+p{
+    color: hsl(59, 96%, 49%)
+}
+
+ul{
+    color: hsla(131, 94%, 47%, 0.872);
+}
+
+#para{
+    color:#00bdfc
+}
