@@ -1,0 +1,32 @@
+.card{
+    width: 30vw;
+    height: 30vh;
+    background-color: black;
+    padding: 10px;
+    border: 3px;
+    border-style: solid;
+    border-color: yellow;
+    margin: 20px 20px 20px 35vw;
+}
+
+body{
+    background-color: aliceblue;
+}
+
+h2{
+    text-align: center;
+    color: deepskyblue;
+}
+
+h3{
+    text-align: center;
+    color: hotpink;
+}
+
+p{
+    text-align: center;
+    color: lawngreen;
+}
+.card:hover h2{
+    color: white;
+}

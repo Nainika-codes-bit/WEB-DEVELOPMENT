@@ -1,0 +1,47 @@
+h1{
+    background-color: deepskyblue;
+    height: 100px;
+    width: 200px;
+    padding: 30px 10px 20px 30px;
+    border-width: 3px 2px 2px 3px;
+    border-style: solid;
+    border-color: black; 
+    margin: 60px 10px 50px 80px;
+    box-sizing: border-box;
+}
+
+ul{
+    background-color: yellow;
+    height: 100px;
+    width: 300px;
+    padding: 30px 5px 10px 40px;
+    border-width: 3px 2px 2px 3px;
+    border-style: solid;
+    border-color: black;
+    margin: 40px 10px 50px 40px;
+    box-sizing: border-box;
+    
+}
+
+#para2{
+    background-color: hotpink;
+    height: 160px;
+    width: 300px;
+    padding: 40px 10px 40px 10px;
+    border-width: 3px 2px 2px 3px;
+    border-style: solid;
+    border-color: black;
+    margin: 50px;
+    box-sizing: border-box;
+}
+
+#para1{
+    background-color: lawngreen;
+    height: 100px;
+    width: 200px;
+    padding: 20px 10px 5px 20px;
+    border-width: 3px 2px 2px 3px;
+    border-style: solid;
+    border-color: black;
+    margin: 40px 10px 30px 80px;   
+}
