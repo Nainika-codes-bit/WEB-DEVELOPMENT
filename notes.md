@@ -204,9 +204,9 @@ A Multipage Website is a website that contains multiple web pages connected thro
 
 ### id and classes
 
-1. iD: An id is a unique name given to an HTML element to identify it.
+1. id - An id is a unique name given to an HTML element to identify it.
 
-2. class: A class is a name given to one or more HTML elements to group them together.
+2. class - A class is a name given to one or more HTML elements to group them together.
 
 #
 
