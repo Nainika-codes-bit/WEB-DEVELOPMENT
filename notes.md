@@ -16,9 +16,7 @@ Note - Some html elements have no content. These elements are called empty eleme
 
 ### Heading Tag
 
-A `<h>` tag defines headings (titles and sub-titles) that you want to display on a web page.
-
-Html headings are defined with `<h1>` to `<h6>`.
+The `<h>` tag defines headings (titles and sub-titles) that you want to display on a web page. They are defined with `<h1>` to `<h6>`.
 
 `<h1>` is for the most important heading. `<h6>` is for the least important heading.
 
@@ -26,7 +24,7 @@ Note - use only `<h1>` per page it represents the main topic or title.
 
 ### Paragraph Tag
 
-A `<p>` tag defines the paragraph. It always start from a new line, and is ususally a block of text. 
+The `<p>` tag defines the paragraph. It always start from a new line, and is ususally a block of text. 
 
 Note - Browsers automatically add some white space before and after a paragraph.
 
@@ -48,7 +46,7 @@ Note - It's an empty tag.
 
 ### List Tag
 
-An `<li>` tag is used to group a set of related items in lists.
+The `<li>` tag is used to group a set of related items in lists.
 
 - Ordered List - An `<ol>` tag is used to mark the list items by numbers.
 
@@ -61,7 +59,7 @@ It is used to show sub-items under a main item.
 
 ### Links
 
-An `<a>` tag is used for hyperlinks. It allow users to click their way from page to page.
+The `<a>` tag is used for hyperlinks. It allow users to click their way from page to page.
 
 The link text is the part that will be visible to the reader. Clicking on the link text, will send the reader to the specified URL address.
 
@@ -218,7 +216,7 @@ An emmet is a shorthand syntax used to quickly generate html code by writing sho
 
 ### Form
 
-A `<form>` tag is used to collect user input. The user input is most often sent to a server for processing.
+The `<form>` tag is used to collect user input. The user input is most often sent to a server for processing.
 
 1. `<input>` - It is used to create a field where users can enter data in an form.
 
@@ -249,6 +247,8 @@ for - Connects the label with an input field using the input's id.
 - radio - Creates a button to select one option from multiple options.
 
 - checkbox - Creates a box that allows users to select one or more options.
+
+- submit - Creates a button that submits the form data to the server when clicked.
 
 #
 
