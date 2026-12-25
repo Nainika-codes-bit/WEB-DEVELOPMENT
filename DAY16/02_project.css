@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+}
+
+header{
+    margin-left: 10px;
+    position: fixed;
+    text-align: center;
+    width: 98%;
+    background-color: deepskyblue;
+    border: 2px;
+    border-style: solid;
+    border-color: black;    
+}
+
+main{
+    padding-top: 50px;
+    margin: 10px;
+    background-color: aliceblue;
+    border: 2px;
+    border-style: solid;
+    border-color: black;   
+}
+
+footer{
+    margin: 10px;
+    background-color: deeppink;
+    border: 2px;
+    border-style: solid;
+    border-color: black; 
+}
+

@@ -1,0 +1,51 @@
+.one{
+    background-color: deepskyblue;
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+}
+
+.two{
+    background-color: deeppink;
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+}
+
+.three{
+    background-color: lawngreen;
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    display: block;
+}
+
+.four{
+    background-color: yellow;
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    display: block;
+}
+
+.five{
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    display: inline-block;
+}
+
+.six{
+    background-color: magenta;
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    display: inline-block;    
+}
+
+.box{
+    border: 3px;
+    border-style: solid;
+    border-color: black;
+}

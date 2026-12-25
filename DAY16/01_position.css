@@ -1,0 +1,60 @@
+.container{
+    background-color: black;
+    height: 800px;
+    width: 100%;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    text-align: center;
+}
+
+.one{
+    background-color: deepskyblue;
+    display: inline-block;
+    position: relative;
+    top: 20px;
+    left: 10px;
+}
+
+.two{
+    background-color: deeppink;
+    display: inline-block;
+    position: static; 
+}
+
+.three{
+    background-color: lawngreen;
+    display: inline-block;
+    position: sticky;
+    top: 20px; 
+}
+
+.four{
+    background-color: yellow;
+    display: inline-block;
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+}    
+
+.five{
+    background-color: red;
+    display: inline-block; 
+}
+
+.six{
+    background-color: aliceblue;
+    display: inline-block;
+    position: fixed;
+    top: 20px;
+    right: 10px;     
+}
+
+.container1{
+    background-color: lightskyblue;
+    height: 800px;
+    width: 100%;
+}
+

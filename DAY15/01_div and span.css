@@ -1,0 +1,21 @@
+.box1{
+    height: 100px;
+    width: 100px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: lightblue;
+    border: 2px;
+    border-style: solid;
+    border-color: black;
+}
+
+.box2{
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: lightpink;
+    border: 2px;
+    border-style: solid;
+    border-color: black;    
+}

@@ -1,0 +1,13 @@
+*{
+    margin: 0px;
+}
+
+.one{
+    background-color: red;
+    height:40vh;
+    width: 30vw;
+    border-radius: 50%;
+    margin:auto;
+    margin-top: 20vw;
+
+}
