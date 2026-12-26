@@ -1,0 +1,25 @@
+*{
+    margin: 0px;
+    margin-top: 10vh;
+}
+
+.box{
+    background-color: orange;
+    height: 20vh;
+    width: 90vw;
+    margin: auto;
+}
+
+.box2{
+    background-color: aliceblue;
+    height: 20vh;
+    width: 90vw;
+    margin: auto;
+}
+
+.box3{
+    background-color: green;
+    height: 20vh;
+    width: 90vw;
+    margin: auto;
+}
