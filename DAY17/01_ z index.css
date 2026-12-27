@@ -1,0 +1,49 @@
+.box1{
+    background-color: deepskyblue;
+    height: 150px;
+    width: 150px;
+    display: inline-block;
+    position: relative;
+    top: 30px;
+    left: 120px;
+   
+}
+
+.box2{
+    background-color: deeppink;
+    height: 150px;
+    width: 150px;
+    display: inline-block;
+    position: relative;
+    top: 90px;
+    right: 5px;
+    z-index: 50px;  
+}
+
+.box3{
+    background-color: lawngreen;
+    height: 150px;
+    width: 150px;
+    border: 2px;
+    display: inline-block;
+    position: relative;
+    top: 150px;
+    right: 120px;
+    z-index: 100px;
+
+}
+
+.box4{
+    background-color: yellow;
+    height: 150px;
+    width: 150px;
+    display: inline-block;
+    position: relative; 
+    top: 200px;
+    right: 220px;
+   
+}
+
+.container{
+    background-color: black;
+}

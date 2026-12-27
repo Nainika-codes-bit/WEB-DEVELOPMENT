@@ -1,0 +1,42 @@
+.container1{
+    background-color: lawngreen;
+    height: 200px;
+    width: 200px;
+    margin: 20px;
+    border: 2px;
+    border-style: solid;
+    border-color: black;
+}
+
+.container2{
+    background-color: deepskyblue;
+    height: 200px;
+    width: 200px;
+    overflow: hidden;
+    margin: 20px;
+    border: 2px;
+    border-style: solid;
+    border-color: black;    
+}
+
+.container3{
+    background-color: yellow;
+    height: 200px;
+    width: 200px;
+    overflow: auto;
+    margin: 20px;
+    border: 2px;
+    border-style: solid;
+    border-color: black;  
+}
+
+.container4{
+    background-color: deeppink;
+    height: 200px;
+    width: 200px;
+    overflow: scroll;
+    margin: 20px;
+    border: 2px;
+    border-style: solid;
+    border-color: black;     
+}

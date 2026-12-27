@@ -1,0 +1,100 @@
+.img1 {
+    height: 200px;
+    width: auto;
+    float: left;
+    margin: 10px;
+}
+
+.img2{
+    height: 200px;
+    width: auto;
+    float: right;
+    margin: 10px;
+}
+
+.img3{
+    height: 200px;
+    width: auto;
+    float: left;
+    margin: 10px;
+}
+
+.img4{
+    height: 200px;
+    width: auto;
+    float: left;
+    margin: 10px;
+}
+
+.img5{
+    height: 200px;
+    width: auto;
+    float: left;
+    margin: 10px;
+}
+
+.img6{
+    height: 200px;
+    width: auto;
+    float: right;
+    margin: 10px;
+}
+
+#img7{
+    height: 200px;
+    width: auto;
+    float: right;
+    margin: 10px;
+}
+
+#img8{
+    height: 200px;
+    width: auto;
+    float: right;
+    margin: 10px;
+}
+
+#img9{
+    height: 200px;
+    width: auto;
+    float: right;
+    margin: 10px;
+}
+
+#img10{
+    height: 200px;
+    width: auto;
+    float: right;
+    margin: 10px;
+    clear: right;    
+}
+
+#img11{
+    height: 200px;
+    width: auto;
+    float: left;
+    margin: 10px;
+}
+
+#img12{
+    height: 200px;
+    width: auto;
+    float: left;
+    margin: 10px;
+    clear: left;    
+}
+
+#img13{
+    height: 200px;
+    width: auto;
+    float: left;
+    margin: 10px;     
+}
+
+#img14{
+    height: 200px;
+    width: auto;
+    float: right;
+    margin: 10px;
+    clear: both; 
+}
