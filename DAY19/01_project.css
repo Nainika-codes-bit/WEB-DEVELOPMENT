@@ -1,0 +1,116 @@
+.box{
+    display: inline-block;
+}
+
+.first{
+    margin-left: 200px;
+    margin-bottom: 20px;
+}
+
+.second{
+    padding-bottom: 10px;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+
+.brand{
+    margin-right: 50px;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.searching{
+    margin-right: 50px;
+    height: 30px;
+    width: 230px;
+    position: relative;
+    bottom: 13px;
+}
+
+.log{
+    position: relative;
+    bottom: 15px;
+}
+
+button{
+    height: 50px;
+    width: 70px;
+    background-color: white;
+    border: none;
+    color: rgb(97, 87, 87);
+    font-size: 15px;
+    margin-right: 50px;    
+}
+
+.sign{
+    position: relative;
+    bottom: 15px;
+}
+
+.dining, .delivery, .nightlife{
+    position: relative;
+    bottom: 18px;
+    left: 5px;
+    font-size: 15px;
+    color: rgb(97, 87, 87);
+}
+
+.img{
+    height: 50px;
+    width: 50px;
+}
+
+
+.container2{
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.third{
+    height: 500px;
+    background-color: whitesmoke;
+}
+
+.container1{
+    margin-left: 200px;
+}
+
+.img1{
+    height: 350px;
+    width: 300px;
+    border-radius: 3%;
+}
+
+.card{
+    position: relative;
+    width: 400px;
+}
+
+.content{
+    margin-left: 5px;
+    position: absolute;
+    bottom: 5px;
+    left: 10px;
+    color: rgba(255, 255, 255, 0.822);
+
+}
+
+.one{
+    position: relative;
+    bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Google Sans', sans-serif;
+}
+
+.two{
+    position: absolute;
+    top: 15px;
+    font-size: 15px;  
+}
+
+.container5{
+    position: relative;
+    top: 5px;
+}
